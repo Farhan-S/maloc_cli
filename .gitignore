@@ -2,4 +2,6 @@
 # Created by `dart pub`
 .dart_tool/
 node_modules
-config.bat
+
+# env files (secrets - never commit)
+.env*
